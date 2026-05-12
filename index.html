@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SweetHut Thailand</title>
+    <link rel="icon" type="image/png" href="/image/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo">
+            <img src="/image/สกรีนช็อต_2026-05-08_232148-removebg-preview.png" alt="Pizza Hut" width="90px" height="55px" />
+        </div>
+        <nav class="user-actions">
+            <span class="sai-icon"><img src="/image/numsai-yim.png" width="30px" height="30px"
+        /></span>
+            <button class="login-btn">Login / Sign Up</button>
+
+            <div class="dropdown">
+                <input type="checkbox" id="lang-toggle" class="dropdown-checkbox" />
+
+                <label for="lang-toggle" class="drop-btn">
+            <img
+              src="/image/Flag_of_the_United_States_(DoS_ECA_Color_Standard).svg.webp"
+              width="25px"
+              height="15px"
+            />▾
+          </label>
+
+                <div class="dropdown-content">
+                    <a href="#"><img src="/image/thailand-152711_1280.webp  " width="25px" height="15px" />TH</a>
+                </div>
+            </div>
+            <div class="cart-btn">
+                <span class="basket-icon"><img src="/image/cart.png" width="30px" height="30px"
+          /></span>
+            </div>
+        </nav>
+    </header>
+    <section class="order-type">
+        <div class="desktop-only">
+
+
+            <span class="text-order-type">Choose Store and Order Type</span>
+            <div class="order-toggle">
+                <span class="delivery">Delivery</span>
+                <span class="pickup">Pickup</span>
+            </div>
+            <div class="mobile-only">
+                <div class="order-toggle-mobile">
+
+                    <div class="order-btn">
+                        <img src="/image/delivery-scooter.png" alt="Delivery Icon" class="order-icon">
+                        <span class="order-title">Delivery</span>
+                        <span class="order-desc">Delivery within 30 mins</span>
+                    </div>
+
+
+                    <div class="order-btn">
+                        <img src="/image/pickup-bag.png" alt="Pickup Icon" class="order-icon">
+                        <span class="order-title">Pickup</span>
+                        <span class="order-desc">Pickup at nearest stores</span>
+                    </div>
+                </div>
+            </div>
+    </section>
+    </div>
+
+    <main class="main-content">
+        <div class="banner-slider">
+            <input type="radio" name="slider" id="banner1" checked />
+            <input type="radio" name="slider" id="banner2" />
+            <input type="radio" name="slider" id="banner3" />
+
+            <div class="banner-track">
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1590004953392-5aba2e72269a?auto=format&fit=crop&w=1200&h=400&q=80" alt="Pretza" />
+                </div>
+                <div class="slide">
+                    <img src="https://media.istockphoto.com/id/1145315624/th/%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%96%E0%B9%88%E0%B8%B2%E0%B8%A2/%E0%B8%84%E0%B8%AD%E0%B8%A5%E0%B9%80%E0%B8%A5%E0%B8%81%E0%B8%8A%E0%B8%B1%E0%B8%99%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%9C%E0%B8%A5%E0%B9%84%E0%B8%A1%E0%B9%89%E0%B8%A3%E0%B8%A7%E0%B8%A1.jpg?b=1&s=1024x1024&w=0&k=20&c=l4wupbNk9k_5mlBXz__kF3QbpgT5tER1KGsQ_hQFfqk="
+                        alt="Promo 2" />
+                </div>
+                <div class="slide">
+                    <img src="https://img.freepik.com/premium-photo/assorted-fresh-fruits-vegetables-arranged-blue-background_632498-2829.jpg" alt="Promo 3" />
+                </div>
+            </div>
+
+            <div class="arrows">
+                <label for="banner3" class="arrow prev arrow-1">&#10094;</label>
+                <label for="banner2" class="arrow next arrow-1">&#10095;</label>
+
+                <label for="banner1" class="arrow prev arrow-2">&#10094;</label>
+                <label for="banner3" class="arrow next arrow-2">&#10095;</label>
+
+                <label for="banner2" class="arrow prev arrow-3">&#10094;</label>
+                <label for="banner1" class="arrow next arrow-3">&#10095;</label>
+            </div>
+
+            <div class="dots">
+                <label for="banner1"></label>
+                <label for="banner2"></label>
+                <label for="banner3"></label>
+            </div>
+        </div>
+
+        <div class="flash-deals-container">
+            <div class="flash-header">
+                <span class="line"></span>
+                <span class="slashes">///</span>
+                <img src="/image/istockphoto-1359005621-1024x1024-removebg-preview.png" height="80px" ; width="80px" />
+                <h2>Flash Deals</h2>
+                <span class="slashes">///</span>
+                <span class="line"></span>
+            </div>
+
+            <div class="deal-card">
+                <div class="timer-section">
+                    <div class="countdown-wrapper">
+                        <div class="countdown-label">Ending in</div>
+
+                        <div class="countdown-blocks">
+                            <div class="time-unit">
+                                <div class="time-box" id="days">00</div>
+                                <div class="time-text">DD</div>
+                            </div>
+                            <div class="time-unit">
+                                <div class="time-box" id="hours">00</div>
+                                <div class="time-text">HH</div>
+                            </div>
+                            <div class="time-unit">
+                                <div class="time-box" id="mins">00</div>
+                                <div class="time-text">MM</div>
+                            </div>
+                            <div class="time-unit">
+                                <div class="time-box" id="secs">00</div>
+                                <div class="time-text">SS</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="promo-image">
+                    <img src="https://www.soimilk.com/wp-content/uploads/2025/07/bingseo.jpg" alt="1 แถม 2 บิงซู" />
+                </div>
+            </div>
+        </div>
+
+        <div class="rewards-section">
+            <div class="rewards-bar">
+                <a href="#" class="reward-item">
+                    <div class="reward-icon">
+                        <img src="/image/strawberry-bingsu-heavy-cream-fresh-600nw-2516299061-removebg-preview.png" alt="Hut Rewards" />
+                    </div>
+                    <div class="reward-text">
+                        <span class="reward-title">Hut Rewards</span>
+                        <span class="reward-link red-text">View Points ></span>
+                    </div>
+                </a>
+
+                <a href="#" class="reward-item">
+                    <div class="reward-icon">
+                        <img src="https://www.pizzahut.co.th/images/home/check_in_icon.png" alt="Check In" />
+                    </div>
+                    <div class="reward-text">
+                        <span class="reward-title">Check In</span>
+                        <span class="reward-link red-text">View Progress ></span>
+                    </div>
+                </a>
+
+                <a href="#" class="reward-item">
+                    <div class="reward-icon">
+                        <img src="https://www.pizzahut.co.th/images/home/gift_card_icon.png" alt="Gift Card" />
+                    </div>
+                    <div class="reward-text">
+                        <span class="reward-title">Gift Card</span>
+                        <span class="reward-link red-text">View Card ></span>
+                    </div>
+                </a>
+
+                <a href="#" class="reward-item">
+                    <div class="reward-icon">
+                        <img src="https://www.pizzahut.co.th/images/home/receipt.png" alt="Earn Points" />
+                    </div>
+                    <div class="reward-text">
+                        <span class="reward-title">Earn Points</span>
+                        <span class="reward-link dark-text">Scan Receipt ></span>
+                    </div>
+                </a>
+            </div>
+
+            <div class="menu-section">
+                <div class="menu-header">
+                    <span class="line"></span>
+                    <span class="slashes">///</span>
+                    <img src="/image/360_F_631797444_FSutUGuRgfh8jBv4vlMnM118dSispKwD-removebg-preview.png" alt="Pizza Icon" class="menu-icon" />
+                    <h2>Menu</h2>
+                    <span class="slashes">///</span>
+                    <span class="line"></span>
+                </div>
+
+                <div class="menu-grid">
+                    <a href="#" class="menu-card">
+                        <h3 class="card-title">Promotion</h3>
+                        <img src="https://cdn.pizzahut.co.th/custom-categories/deals-13082024042951.jpg" alt="Promotion" class="card-img" />
+                    </a>
+
+                    <a href="#" class="menu-card">
+                        <h3 class="card-title">Combo</h3>
+                        <img src="https://www.shutterstock.com/image-vector/korean-bingsu-dessert-bowl-vector-600nw-2688251237.jpg" alt="Combo" class="card-img" />
+                    </a>
+
+                    <a href="#" class="menu-card">
+                        <h3 class="card-title">Melon</h3>
+                        <img src="https://www.shutterstock.com/image-vector/melon-bingsu-dessert-fruit-ice-600nw-2625018845.jpg" alt="Pizza" class="card-img" />
+                    </a>
+
+                    <a href="#" class="menu-card">
+                        <h3 class="card-title">Rasberry</h3>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTaEl8YuIpg-MJQcqAJqPNU3TltazUPBAK5w&s" alt="Napoli Pizza" class="card-img" />
+                    </a>
+
+                    <a href="#" class="menu-card">
+                        <h3 class="card-title">Stawberry</h3>
+                        <img src="https://www.shutterstock.com/image-vector/strawberry-bingsu-heavy-cream-fresh-600nw-2516299061.jpg" alt="Melts" class="card-img" />
+                    </a>
+
+                    <a href="#" class="menu-card">
+                        <h3 class="card-title">Mango</h3>
+                        <img src="https://www.shutterstock.com/image-vector/mango-bingsu-heavy-cream-cubes-600nw-2516305025.jpg" alt="Volcano" class="card-img" />
+                    </a>
+
+                    <a href="#" class="menu-card">
+                        <h3 class="card-title">Caramel</h3>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUrrX5gAzVzM8iOLF8z-HGD0tMjAmeqolZ3g&s" alt="Salad" class="card-img" />
+                    </a>
+
+                    <a href="#" class="menu-card">
+                        <h3 class="card-title">Durian</h3>
+                        <img src="/image/1651057888_8cda81fc7ad906927144235dda5fdf15-removebg-preview.png" alt="Steak" class="card-img" />
+                    </a>
+
+                    <a href="#" class="menu-card">
+                        <h3 class="card-title">Rainbow</h3>
+                        <img src="/image/stock-photo-colourful-bingsu-topped-with-fresh-fruit-and-ice-cream-2015362805-removebg-preview.png" alt="Spaghetti" class="card-img" />
+                    </a>
+
+                    <a href="#" class="menu-card">
+                        <h3 class="card-title">Chocolate</h3>
+                        <img src="/image/download-removebg-preview.png" alt="Appetizers" class="card-img" />
+                    </a>
+
+                    <a href="#" class="menu-card">
+                        <h3 class="card-title">Oreo</h3>
+                        <img src="/image/images__1_-removebg-preview.png" alt="Wings" class="card-img" />
+                    </a>
+
+                    <a href="#" class="menu-card">
+                        <h3 class="card-title">Blueberry</h3>
+                        <img src="/image/000J9ID8324817DF8D4B0Aj-removebg-preview.png" class="card-img" />
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <section class="discover-section">
+
+            <div class="discover-banner">
+                <div class="banner-content">
+                    <span class="line-white"></span>
+                    <span class="slashes-white">///</span>
+                    <img src="/image/360_F_631797444_FSutUGuRgfh8jBv4vlMnM118dSispKwD-removebg-preview.png" alt="Icon" class="banner-icon">
+                    <h2>Discover More Promos</h2>
+                    <span class="slashes-white">///</span>
+                    <span class="line-white"></span>
+                </div>
+            </div>
+
+            <div class="promo-grid">
+
+                <a href="#" class="promo-item">
+                    <div class="promo-img-wrapper">
+                        <img src="https://sulbinginternational.wordpress.com/wp-content/uploads/2017/08/sulbing-international-768x612.png" alt="Promo 1">
+                    </div>
+                    <p class="promo-title">บิงซูทุกเมนูลด 50% </p>
+                </a>
+
+                <a href="#" class="promo-item">
+                    <div class="promo-img-wrapper">
+                        <img src="https://mpics.mgronline.com/pics/Images/564000006289901.JPEG" alt="Promo 2">
+                    </div>
+                    <p class="promo-title">รามยอน บิงซู</p>
+                </a>
+
+                <a href="#" class="promo-item">
+                    <div class="promo-img-wrapper">
+                        <img src="https://img.salehere.co.th/p/1200x0/2019/07/18/ual4rncqwo1j.jpg" alt="Promo 3">
+                    </div>
+                    <p class="promo-title">บิงซูข้าวเหนียวมะม่วง 1 แถม 1</p>
+                </a>
+
+                <a href="#" class="promo-item">
+                    <div class="promo-img-wrapper">
+                        <img src="https://img.delicious.com.au/ofhyQnL5/del/2023/08/bingsu-218081-1.png" alt="Promo 4">
+                    </div>
+                    <p class="promo-title">IT's not Nam-khaeng-sai, It's Bingsu</p>
+                </a>
+
+                <a href="#" class="promo-item">
+                    <div class="promo-img-wrapper">
+                        <img src="https://cdn.pizzahut.co.th/blog_images/desktop-hut-rewards-01112024113636.jpg" alt="Hut Rewards">
+                    </div>
+                    <p class="promo-title">Hut Rewards</p>
+                </a>
+
+                <a href="#" class="promo-item">
+                    <div class="promo-img-wrapper">
+                        <img src="https://letslearnenglish.com/wp-content/uploads/2017/06/idontknow2.jpg" alt="Who Are We">
+                    </div>
+                    <p class="promo-title">WHO ARE WE?</p>
+                </a>
+
+            </div>
+
+            <div class="show-more-container">
+                <a href="#" class="btn-show-more">Show More ></a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+
+            <div class="footer-links-row">
+                <div class="footer-col">
+                    <h4>Help & Service</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Locations</a></li>
+                        <li><a href="#">FAQs & Help</a></li>
+                        <li><a href="#">Nutrition</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Our Policies</h4>
+                    <ul>
+                        <li><a href="#">Privacy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">PDPA</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <ul>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">About Us</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom-section">
+
+                <div class="download-block">
+
+                    <div class="download-left">
+                        <h2 class="download-title">DOWNLOAD NOW</h2>
+                        <div class="store-badges">
+                            <a href="#">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play"></a>
+                            <a href="#">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="Download on the App Store"></a>
+                        </div>
+                    </div>
+
+                    <div class="download-right">
+                        <img src="https://www.pizzahut.co.th/images\qr_code_PHC_App_link.png" alt="QR Code" class="qr-code">
+                    </div>
+
+                </div>
+
+                <p class="tagline">Easy to order, Fast, Hot & Everywhere delivery</p>
+                <p class="copyright">&copy; 2026 PHC All rights reserved.</p>
+
+            </div>
+
+        </div>
+    </footer>
+
+    <script>
+        // 1. กำหนดเวลาสิ้นสุดของโปรโมชั่น (Target Date)
+        const countDownDate = new Date("Dec 31, 2026 23:59:59").getTime();
+
+        // 2. ใช้ setInterval เพื่ออัปเดตเวลาทุกๆ 1 วินาที
+        const timerInterval = setInterval(function() {
+            // ดึงเวลาปัจจุบัน
+            const now = new Date().getTime();
+
+            // หาระยะห่างระหว่างเวลาที่กำหนด กับ เวลาปัจจุบัน (หน่วยเป็นมิลลิวินาที)
+            const distance = countDownDate - now;
+
+            // 3. คำนวณเวลาออกมาเป็น วัน, ชั่วโมง, นาที, วินาที
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor(
+                (distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60),
+            );
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            // 4. สร้างฟังก์ชันเล็กๆ สำหรับเติมเลข 0 ข้างหน้า (แก้ไขเอาช่องว่างตรง "0 " ออกเป็น "0")
+            const formatTime = (time) => (time < 10 ? "0" + time : time);
+
+            // 5. นำค่าที่คำนวณได้ไปแสดงผลในกล่อง HTML ตาม ID ที่ตั้งไว้
+            if (distance >= 0) {
+                document.getElementById("days").innerHTML = formatTime(days);
+                document.getElementById("hours").innerHTML = formatTime(hours);
+                document.getElementById("mins").innerHTML = formatTime(minutes);
+                document.getElementById("secs").innerHTML = formatTime(seconds);
+            }
+            // 6. เช็คว่าถ้าเวลาหมดแล้ว ให้หยุดการทำงานและแสดงข้อความ
+            else {
+                clearInterval(timerInterval); // หยุดการนับ
+
+                // ถ้าเวลาหมด ให้เปลี่ยนกล่องทั้งหมดเป็นคำว่า EXPIRED แบบตัวใหญ่ๆ
+                const timerSection = document.querySelector(".timer-section");
+                if (timerSection) {
+                    timerSection.innerHTML =
+                        "<h2 style='color: white; margin: 0;'>EXPIRED</h2>";
+                }
+            }
+        }, 1000);
+    </script>
+</body>
+
+</html>
