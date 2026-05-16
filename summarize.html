@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สรุปคำสั่ง CSS นอกบทเรียนวิชา INT150</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 0 20px;
+            line-height: 1.6;
+            color: #000000;
+        }
+        
+        h1 {
+            text-align: center;
+            font-size: 24px;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+        
+        .rule-box {
+            border: 1px solid #b34141;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 4px;
+            background-color: #faeaea;
+        }
+        
+        .rule-title {
+            font-size: 18px;
+            font-weight: bold;
+            margin-top: 0;
+            margin-bottom: 10px;
+            color: #000;
+        }
+        
+        code {
+            background-color: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: monospace;
+            font-size: 14px;
+            border: 1px solid #dddddd;
+        }
+        
+        pre {
+            background-color: #f9f9f9;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            overflow-x: auto;
+            font-family: monospace;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>สรุปคำสั่ง CSS นอกบทเรียน</h1>
+    <div class="rule-box">
+        <div class="rule-title">1. box-shadow</div>
+        <p><strong>หน้าที่:</strong> ใช้สำหรับสร้างเงาให้กับตัวกล่อง (Container) เพื่อให้องค์ประกอบดูมีมิติ ตื้นลึกหนาบาง (ในห้องเรียนมีสอนเฉพาะ text-shadow ที่เป็นเงาของตัวหนังสือเท่านั้น)</p>
+        <p><strong>ตัวอย่างโค้ด:</strong></p>
+        <pre>box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);</pre>
+    </div>
+
+
+    <div class="rule-box">
+        <div class="rule-title">2. cursor: pointer;</div>
+        <p><strong>หน้าที่:</strong> เปลี่ยนสัญลักษณ์ของเมาส์ให้เป็นรูปมือเมื่อเลื่อนเมาส์ไปชี้ที่วัตถุนั้นๆ เพื่อสื่อสารให้ผู้ใช้รู้ว่าองค์ประกอบนี้สามารถคลิกหรือกดได้</p>
+        <p><strong>ตัวอย่างโค้ด:</strong></p>
+        <pre>cursor: pointer;</pre>
+    </div>
+
+
+    <div class="rule-box">
+        <div class="rule-title">3. overflow-x</div>
+        <p><strong>หน้าที่:</strong> ใช้สำหรับควบคุมและจัดการเนื้อหาที่ล้นขอบกล่องเฉพาะใน "แนวนอน" (แกน X) เท่านั้น เช่น การสั่งซ่อนส่วนที่ล้น หรือการเปิดแถบเลื่อนเฉพาะแนวนอน (ในห้องเรียนสอน overflow ในภาพรวม)</p>
+        <p><strong>ตัวอย่างโค้ด:</strong></p>
+        <pre>overflow-x: hidden; /* หรือ overflow-x: auto; */</pre>
+    </div>
+
+
+    <div class="rule-box">
+        <div class="rule-title">4. :checked (Pseudo-class)</div>
+        <p><strong>หน้าที่:</strong> เป็น Selector ที่ใช้ตรวจสอบว่าอินพุตประเภท Checkbox หรือ Radio Button นั้นกำลังถูกติ๊กเลือกอยู่หรือไม่ ในโค้ดนำมาใช้ทำปุ่มเปิด-ปิด Dropdown หรือหน้าสไลด์แบนเนอร์โดยไม่ต้องพึ่งพา JavaScript</p>
+        <p><strong>ตัวอย่างโค้ด:</strong></p>
+        <pre>.dropdown-checkbox:checked ~ .dropdown-content { display: block; }</pre>
+    </div>
+
+
+    <div class="rule-box">
+        <div class="rule-title">5. object-fit: cover;</div>
+        <p><strong>หน้าที่:</strong> สั่งให้รูปภาพขยายเต็มพื้นที่และทำการครอบตัด (Crop) ส่วนที่ล้นกล่องออกไปโดยอัตโนมัติ ช่วยรักษาอัตราส่วนเดิมของภาพไว้ ไม่ให้รูปภาพถูกบีบจนบิดเบี้ยวหรือผิดรูป</p>
+        <p><strong>ตัวอย่างโค้ด:</strong></p>
+        <pre>object-fit: cover;</pre>
+    </div>
+
+
+    <div class="rule-box">
+        <div class="rule-title">6. aspect-ratio</div>
+        <p><strong>หน้าที่:</strong> ใช้กำหนดและล็อกอัตราส่วนความกว้างต่อความสูงขององค์ประกอบให้คงที่โดยอัตโนมัติ เช่น 16/9 (ในห้องเรียนมีคำนี้แต่สอนใช้เฉพาะเป็นเงื่อนไขตรวจสอบหน้าจอใน @media Query เท่านั้น ไม่ได้สอนใช้เป็น Property ของกล่องตรงๆ)</p>
+        <p><strong>ตัวอย่างโค้ด:</strong></p>
+        <pre>aspect-ratio: 16 / 9;</pre>
+    </div>
+
+
+    <div class="rule-box">
+        <div class="rule-title">7. display: contents;</div>
+        <p><strong>หน้าที่:</strong> สั่งให้ตัวกล่อง Container สลายโครงสร้างของตัวเองทิ้งไปชั่วคราว ทำให้ Element ลูกๆ ที่อยู่ข้างในขยับขึ้นไปจัดเลย์เอาต์รวมกับกล่องชั้นนอกสุดแทน (ในห้องเรียนสอนค่าพื้นฐาน เช่น block, inline, none, flex, grid)</p>
+        <p><strong>ตัวอย่างโค้ด:</strong></p>
+        <pre>display: contents;</pre>
+    </div>
+
+
+    <div class="rule-box">
+        <div class="rule-title">8. ::-webkit-scrollbar (Pseudo-element)</div>
+        <p><strong>หน้าที่:</strong> ใช้สำหรับเข้าถึงและจัดการแถบเลื่อน (Scrollbar) ของเบราว์เซอร์ตระกูล WebKit (เช่น Chrome, Safari) ในโค้ดนำมาใช้ซ่อนแถบเลื่อนไม่ให้แสดงผลเพื่อความสวยงาม แต่ผู้ใช้ยังคงใช้ปัดเลื่อนซ้ายขวาได้ปกติ</p>
+        <p><strong>ตัวอย่างโค้ด:</strong></p>
+        <pre>.rewards-bar::-webkit-scrollbar { display: none; }</pre>
+    </div>
+
+</body>
+
+</html>

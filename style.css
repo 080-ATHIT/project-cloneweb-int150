@@ -389,6 +389,11 @@ img {
     font-weight: 600;
 }
 
+.rewards-section {
+    background-color: #f2f2f2;
+    padding: 20px 20px 20px 20px;
+}
+
 .rewards-bar {
     display: flex;
     justify-content: space-evenly;
@@ -726,6 +731,18 @@ img {
     display: none;
 }
 
+.hidden-checkbox {
+    display: none;
+}
+
+.extra-item {
+    display: flex;
+}
+
+.btn-wrapper {
+    display: none;
+}
+
 
 /*Tablet */
 
@@ -951,10 +968,6 @@ img {
         justify-content: center;
         width: 90%;
     }
-    .rewards-section {
-        background-color: #f2f2f2;
-        padding: 20px 20px 20px 20px;
-    }
     .rewards-bar {
         width: 90%;
         display: flex;
@@ -967,7 +980,6 @@ img {
         overflow-x: auto;
         background-color: #ffffff;
         overflow-x: auto;
-        -webkit-overflow-scrolling: touch;
     }
     .rewards-bar::-webkit-scrollbar {
         display: none;
